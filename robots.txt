@@ -1,0 +1,4 @@
+Sitemap: https://ncmdao2023-iitg.github.io/ncddao2023-iitg/sitemapindex.xml
+
+User-Agent: *
+Host: ncmdao2023-iitg.github.io

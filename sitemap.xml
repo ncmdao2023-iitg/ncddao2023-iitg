@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+    xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    xmlns:xhtml="http://www.w3.org/1999/xhtml"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+                        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+ <url>
+  <loc>https://ncmdao2023-iitg.github.io/ncddao2023-iitg/</loc>
+  <lastmod>2024-07-01T05:10:00Z</lastmod>
+ </url>
+ <url>
+  <loc>https://ncmdao2023-iitg.github.io/ncddao2023-iitg/archive.html</loc>
+  <lastmod>2026-12-28T11:47:00Z</lastmod>
+ </url>
+ <url>
+  <loc>https://ncmdao2023-iitg.github.io/ncddao2023-iitg/categories/</loc>
+  <lastmod>2023-11-29T18:24:00Z</lastmod>
+ </url>
+ <url>
+  <loc>https://ncmdao2023-iitg.github.io/ncddao2023-iitg/galleries/</loc>
+  <lastmod>2023-11-29T18:24:00Z</lastmod>
+ </url>
+ <url>
+  <loc>https://ncmdao2023-iitg.github.io/ncddao2023-iitg/listings/</loc>
+  <lastmod>2023-11-29T18:24:00Z</lastmod>
+ </url>
+ <url>
+  <loc>https://ncmdao2023-iitg.github.io/ncddao2023-iitg/posts/</loc>
+  <lastmod>2024-07-01T05:11:00Z</lastmod>
+ </url>
+</urlset>
