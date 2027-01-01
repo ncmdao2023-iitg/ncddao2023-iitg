@@ -32,7 +32,7 @@
 
 |
 
-.. image:: images/sponsors.png
+.. image:: /images/sponsors.png
 	:width: 100%
 
 
