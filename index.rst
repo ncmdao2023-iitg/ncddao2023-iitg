@@ -33,7 +33,7 @@
 |
 
 .. figure:: /images/sponsors.png
-	:width: 100%
+	:width: 90%
 
 
 **About Us**
