@@ -35,7 +35,7 @@
 .. raw:: html
 
    <div style="text-align:center; margin:20px 0;">
-     <img src="images/sponsors.png" alt="Sponsors" style="max-width:100%; height:auto;">
+     <img src="/images/sponsors.png" alt="Sponsors" style="max-width:100%; height:auto;">
    </div>
    
    
