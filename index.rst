@@ -32,16 +32,15 @@
 
 |
 
-+--------------------------------+-------------------------------+---------------------------------+
-| .. image:: images/TIHLogo.png  | .. image::  images/pmt1.png   | .. image::  images/CMTI.png     |
-|    :scale: 45%                 |   :scale: 20%                 |    :scale: 30%                  |
-+--------------------------------+-------------------------------+---------------------------------+
+.. raw:: html
 
-+--------------------------------+-------------------------------+---------------------------------+
-| .. image:: images/white.png    | .. image::  images/comsol1.png| .. image::  images/boson.png    |
-|    :scale: 45%                 |   :scale: 20%                 |    :scale: 50%                  |
-+--------------------------------+-------------------------------+---------------------------------+
-
+   <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:30px; margin:20px 0;">
+     <img src="images/TIHLogo.png"  alt="TIH IITG TIDF"        style="height:80px; width:auto;">
+     <img src="images/pmt1.png"     alt="Phillips Machine Tools" style="height:80px; width:auto;">
+     <img src="images/CMTI.png"     alt="CMTI"                  style="height:80px; width:auto;">
+     <img src="images/comsol1.png"  alt="COMSOL"                style="height:80px; width:auto;">
+     <img src="images/boson.png"    alt="BosonQ Psi"            style="height:80px; width:auto;">
+   </div>
 
 
 **About Us**
