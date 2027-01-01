@@ -32,9 +32,9 @@
 
 |
 
-.. figure:: /images/sponsors.png
-	:width: 90%
-
+.. image:: images/sponsors.png
+   :alt: Sponsors
+   :align: center
 
 **About Us**
 -------------------
