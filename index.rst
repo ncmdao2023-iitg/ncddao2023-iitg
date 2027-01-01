@@ -33,12 +33,12 @@
 |
 
 +--------------------------------+-------------------------------+---------------------------------+
-| .. image:: images/TIHLogo.png  | .. image:: /images/pmt1.png   | .. image:: /images/CMTI.png     |
+| .. image:: images/TIHLogo.png  | .. image::  images/pmt1.png   | .. image::  images/CMTI.png     |
 |    :scale: 45%                 |   :scale: 20%                 |    :scale: 30%                  |
 +--------------------------------+-------------------------------+---------------------------------+
 
 +--------------------------------+-------------------------------+---------------------------------+
-| .. image:: images/white.png    | .. image:: /images/comsol1.png| .. image:: /images/boson.png    |
+| .. image:: images/white.png    | .. image::  images/comsol1.png| .. image::  images/boson.png    |
 |    :scale: 45%                 |   :scale: 20%                 |    :scale: 50%                  |
 +--------------------------------+-------------------------------+---------------------------------+
 
