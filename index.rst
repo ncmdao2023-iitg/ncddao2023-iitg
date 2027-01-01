@@ -32,10 +32,13 @@
 
 |
 
-.. image:: images/sponsors.png
-   :alt: Sponsors
-   :align: center
+.. raw:: html
 
+   <div style="text-align:center; margin:20px 0;">
+     <img src="images/sponsors.png" alt="Sponsors" style="max-width:100%; height:auto;">
+   </div>
+   
+   
 **About Us**
 -------------------
 
